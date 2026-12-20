@@ -23,3 +23,5 @@ while True:
     # Receive server response
     response, server = client_socket.recvfrom(1024)
     print("Server Response:", response.decode())
+
+client_socket.close()
